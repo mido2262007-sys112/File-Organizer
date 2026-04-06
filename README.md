@@ -1,4 +1,4 @@
-## OverView
+## Overview
 A simple file organizer written in Python. It takes any messy folder and categorizes every file into organized subfolders
 
 ## Key Features
